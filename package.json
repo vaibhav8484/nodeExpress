@@ -1,0 +1,23 @@
+{
+  "name": "master-node",
+  "version": "1.0.0",
+  "description": "Node practice for express and interview",
+  "keywords": [
+    "demo",
+    "projects"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "nodeExpress"
+  },
+  "license": "ISC",
+  "author": "Vaibhav Jawane",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
